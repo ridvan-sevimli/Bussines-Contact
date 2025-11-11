@@ -11,6 +11,11 @@
 		8C7044152A404B3E004B3613 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7044142A404B3E004B3613 /* ContentView.swift */; };
 		8C7044172A404B40004B3613 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8C7044162A404B40004B3613 /* Assets.xcassets */; };
 		8C70441A2A404B40004B3613 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8C7044192A404B40004B3613 /* Preview Assets.xcassets */; };
+		8C7044212A404BC4004B3613 /* Contact.json in Resources */ = {isa = PBXBuildFile; fileRef = 8C7044202A404BC4004B3613 /* Contact.json */; };
+		8C7044232A404C4F004B3613 /* JsonMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7044222A404C4F004B3613 /* JsonMapping.swift */; };
+		8C7044252A404DDE004B3613 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7044242A404DDE004B3613 /* ViewModel.swift */; };
+		8C7044272A404E81004B3613 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7044262A404E81004B3613 /* DetailView.swift */; };
+		8C7044312A4065A5004B3613 /* Database.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7044302A4065A5004B3613 /* Database.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +24,11 @@
 		8C7044142A404B3E004B3613 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		8C7044162A404B40004B3613 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8C7044192A404B40004B3613 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		8C7044202A404BC4004B3613 /* Contact.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = Contact.json; sourceTree = "<group>"; };
+		8C7044222A404C4F004B3613 /* JsonMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JsonMapping.swift; sourceTree = "<group>"; };
+		8C7044242A404DDE004B3613 /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		8C7044262A404E81004B3613 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		8C7044302A4065A5004B3613 /* Database.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Database.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +63,11 @@
 			children = (
 				8C7044122A404B3E004B3613 /* BussinesContactApp.swift */,
 				8C7044142A404B3E004B3613 /* ContentView.swift */,
+				8C7044262A404E81004B3613 /* DetailView.swift */,
+				8C7044222A404C4F004B3613 /* JsonMapping.swift */,
+				8C7044242A404DDE004B3613 /* ViewModel.swift */,
+				8C7044302A4065A5004B3613 /* Database.swift */,
+				8C7044202A404BC4004B3613 /* Contact.json */,
 				8C7044162A404B40004B3613 /* Assets.xcassets */,
 				8C7044182A404B40004B3613 /* Preview Content */,
 			);
@@ -125,6 +140,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C7044212A404BC4004B3613 /* Contact.json in Resources */,
 				8C70441A2A404B40004B3613 /* Preview Assets.xcassets in Resources */,
 				8C7044172A404B40004B3613 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +153,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C7044312A4065A5004B3613 /* Database.swift in Sources */,
 				8C7044152A404B3E004B3613 /* ContentView.swift in Sources */,
 				8C7044132A404B3E004B3613 /* BussinesContactApp.swift in Sources */,
+				8C7044252A404DDE004B3613 /* ViewModel.swift in Sources */,
+				8C7044272A404E81004B3613 /* DetailView.swift in Sources */,
+				8C7044232A404C4F004B3613 /* JsonMapping.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

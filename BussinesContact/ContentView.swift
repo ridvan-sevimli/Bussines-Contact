@@ -8,14 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundColor(.accentColor)
-            Text("Hello, world!")
+    @ObservedObject var model = ViewModel()
+    var body: some View{
+        NavigationView{
+            List(model.data){ entry in
+                NavigationLink(destination: DetailView(entry: entry)){
+                    HStack{
+                        VStack(alignment: .leading){
+                            Text(entry.contact).font(.headline)
+                            Text(entry.companyName).font(.subheadline)
+                            
+                        }
+                    }
+                }
+            }.task{
+                model.loadData() // Jason File load
+            }.refreshable {
+                model.loadData() // Jason File load
+            }.navigationTitle("Contacts")
         }
-        .padding()
     }
 }
 
